@@ -63,10 +63,10 @@ class _ImageInputState extends State<ImageInput> {
         ),
         SizedBox(width: 10),
         Expanded(
-          child: FlatButton.icon(
+          child: TextButton.icon(
             icon: Icon(Icons.camera),
             label: Text('Tirar foto'),
-            textColor: Theme.of(context).primaryColor,
+            style: TextButton.styleFrom(foregroundColor: Theme.of(context).primaryColor),
             onPressed: _takePicture,
           ),
         ),

@@ -81,12 +81,14 @@ class _PlaceFormState extends State<PlaceForm> {
               ),
             ),
           ),
-          RaisedButton.icon(
+          ElevatedButton.icon(
             icon: Icon(Icons.add),
             label: Text('Adicionar'),
-            color: Theme.of(context).accentColor,
-            elevation: 0,
-            materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Theme.of(context).colorScheme.secondary,
+              elevation: 0,
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            ),
             onPressed: _isValidForm() ? _submitForm : null,
           )
         ],

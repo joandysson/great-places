@@ -77,16 +77,16 @@ class _LocationInputState extends State<LocationInput> {
         Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            FlatButton.icon(
+            TextButton.icon(
               icon: Icon(Icons.location_on),
               label: Text('Localização Atual'),
-              textColor: Theme.of(context).primaryColor,
+              style: TextButton.styleFrom(foregroundColor: Theme.of(context).primaryColor),
               onPressed: _getCurrentUserLocation,
             ),
-            FlatButton.icon(
+            TextButton.icon(
               icon: Icon(Icons.map),
               label: Text('Selecione no Mapa'),
-              textColor: Theme.of(context).primaryColor,
+              style: TextButton.styleFrom(foregroundColor: Theme.of(context).primaryColor),
               onPressed: _selectOnMap,
             ),
           ],

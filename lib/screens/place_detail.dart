@@ -31,10 +31,10 @@ class PlaceDetail extends StatelessWidget {
             ),
           ),
           SizedBox(height: 10),
-          FlatButton.icon(
+          TextButton.icon(
             icon: Icon(Icons.map),
             label: Text('Ver no Mapa'),
-            textColor: Theme.of(context).primaryColor,
+            style: TextButton.styleFrom(foregroundColor: Theme.of(context).primaryColor),
             onPressed: () {
               Navigator.of(context).push(
                 MaterialPageRoute(
